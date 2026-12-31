@@ -39,6 +39,8 @@ details p {margin:0;padding:0 1.34rem 1.2rem;color:var(--sub)}
 summary:hover {color:var(--pink)}
 .contact {background:linear-gradient(115deg,#f4edff,#ffe9ef);padding:clamp(1.5rem,5vw,2.6rem);scroll-margin-top:1rem}
 .contact p {max-width:65ch}
+.contact .alternative {margin-bottom:0;border-top:1px solid #d9c5d8;padding-top:1rem;font-size:.96rem;color:var(--sub)}
+.contact .button {max-width:100%;overflow-wrap:anywhere;text-align:center;margin-top:0}
 .button {display:inline-block;background:#ac1e58;color:#fff;border-radius:30px;padding:.8rem 1.4rem;margin-top:.3rem;box-shadow:0 4px 0 #7f1946;text-decoration:none;line-height:1.4}
 .button:hover {background:#901248;color:white}
 article {margin-top:0;padding:0 .9rem}
@@ -71,5 +73,6 @@ footer a {line-height:44px}
   h1 {font-size:clamp(1.7rem,10vw,2.32rem)}
   .contact {padding:1.35rem}
   .contact a {font-size:.9rem}
+  .contact .button {padding-inline:.65rem}
 }
 @media(forced-colors:active){details,.button {border:2px solid ButtonText}}
